@@ -19,4 +19,4 @@
 - Ubicación: El Ojo, El Castillo de la Tempestad
 - Probabilidad de Botín: 1.76%
 
-[Return](Home)
+[Next](Page%203)
